@@ -1,8 +1,8 @@
 process.env.OFFLINE_AFTER_MS = '200';
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const geo = require('../src/geo');
-const { redis } = require('../src/redis');
+const geo = require('./geo');
+const { redis } = require('./redis');
 
 test('silent riders drop out of nearest search', async () => {
   const id = 'offline-test';

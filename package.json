@@ -7,9 +7,9 @@
     "test": "test"
   },
   "scripts": {
-    "test": "node --test --test-concurrency=1 test/*.test.js",
-    "start": "node src/server.js",
-    "simulate": "node scripts/simulate.js"
+    "test": "node --test --test-concurrency=1 *.test.js",
+    "start": "node server.js",
+    "simulate": "node simulate.js"
   },
   "keywords": [],
   "author": "",

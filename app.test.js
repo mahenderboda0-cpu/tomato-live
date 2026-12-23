@@ -3,7 +3,7 @@ process.env.OFFER_TTL_MS = '1500';
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const crypto = require('crypto');
-const { start } = require('../src/server');
+const { start } = require('./server');
 
 let base, app;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
